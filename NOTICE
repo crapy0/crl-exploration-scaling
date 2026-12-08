@@ -1,0 +1,10 @@
+This project adapts Scaling CRL:
+https://github.com/wang-kevin3290/scaling-crl
+Kevin Wang, Ishaan Javali, Michal Bortkiewicz, Tomasz Trzcinski, Benjamin Eysenbach.
+Upstream code is distributed under the Apache License 2.0; see LICENSE.
+Local changes: directed-goal and LBS exploration, offline training, evaluation,
+replay retention and recovery, reproducible experiment commands and result loading.
+Project contributors: Sumin Kim and Seungwoon Nam, Chung-Ang University.
+Environment assets retain their original accompanying licenses.
+DISCOVER adaptation reference: https://github.com/LeanderDiazBone/discover
+LBS reference: https://github.com/mazpie/lbs-exploration
